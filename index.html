@@ -13,6 +13,11 @@
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 
   html, body { margin: 0; padding: 0; }
+  html {
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
 
   body {
     background:
@@ -21,7 +26,7 @@
       radial-gradient(80% 30% at 50% 106%, rgba(255, 208, 140, 0.18), transparent 68%),
       linear-gradient(180deg, #564a9e 0%, #5d4ba6 16%, #6a52ab 40%, #775aab 64%, #8664ae 86%, #8e6cb0 100%);
     color: #fdf9ff;
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "MiSans", "OPPO Sans", "vivo Sans", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "Source Han Sans CN", "Hiragino Sans GB", "Microsoft YaHei", "Heiti SC", sans-serif;
     font-size: 15px;
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
@@ -312,10 +317,9 @@
   .cd-num {
     display: block;
     font-size: clamp(21px, 6.6vw, 27px);
-    font-weight: 800;
+    font-weight: 700;
     line-height: 1.1;
     color: #fff6de;
-    font-variant-numeric: tabular-nums;
     text-shadow: 0 2px 4px rgba(50, 20, 10, 0.35);
   }
 
@@ -346,7 +350,7 @@
     gap: 10px;
     margin: 0 0 clamp(12px, 3.4vw, 16px);
     font-size: clamp(16px, 4.6vw, 18px);
-    font-weight: 800;
+    font-weight: 700;
     letter-spacing: 1.4px;
     white-space: nowrap;
     color: #fff2cf;
@@ -404,7 +408,7 @@
   }
 
   .info-value.strong {
-    font-weight: 800;
+    font-weight: 700;
     font-size: clamp(14.5px, 4.1vw, 16px);
     letter-spacing: 0.3px;
     text-shadow: 0 1px 3px rgba(40, 16, 76, 0.4);
@@ -455,7 +459,7 @@
     background: linear-gradient(135deg, #fff0cc 0%, #f7d089 34%, #e0a945 100%);
     color: #5a3406;
     font-size: clamp(15px, 4.2vw, 16.5px);
-    font-weight: 800;
+    font-weight: 700;
     letter-spacing: 1.6px;
     text-decoration: none;
     box-shadow: 0 10px 24px rgba(120, 74, 14, 0.38), 0 1px 0 rgba(255, 255, 255, 0.7) inset;
@@ -492,9 +496,8 @@
 
   .flow-time {
     font-size: clamp(11px, 3vw, 12px);
-    font-weight: 800;
+    font-weight: 700;
     color: #ffe4a8;
-    font-variant-numeric: tabular-nums;
     white-space: nowrap;
     padding-top: 1px;
   }
@@ -551,9 +554,8 @@
 
   .award-money {
     font-size: clamp(11.5px, 3.2vw, 13px);
-    font-weight: 800;
+    font-weight: 700;
     color: #ffeeb8;
-    font-variant-numeric: tabular-nums;
     white-space: nowrap;
   }
 
@@ -577,7 +579,7 @@
     line-height: 1.62;
   }
 
-  .rule-item b { color: #fffdf8; font-weight: 800; margin-right: 3px; }
+  .rule-item b { color: #fffdf8; font-weight: 700; margin-right: 3px; }
 
   .rule-dot {
     margin-top: 7px;
@@ -1033,7 +1035,7 @@
     <span class="signup-tag">才艺不限 · 敢秀就来</span>
     <h2>点击报名 · 争当才艺之星</h2>
     <p>演唱、舞蹈、器乐、曲艺、魔术、武术、书画、朗诵、小品、脱口秀、亲子表演皆可。每人限报一个节目，个人赛与组合赛任选其一。</p>
-    <a class="btn" id="signupBtn" href="https://j0eukrlohu.feishu.cn/share/base/form/shrcnxrlzUXhVf4YJP9HjWlIewh?from=navigation" target="_blank" rel="noopener">打 开 报 名 表</a>
+    <a class="btn" id="signupBtn" href="https://j0eukrlohu.feishu.cn/share/base/form/shrcnxrlzUXhVf4YJP9HjWlIewh" target="_blank" rel="noopener">打 开 报 名 表</a>
     <div class="signup-note">组合赛由队长统一填报 · 子女参赛需在职员工陪同报名</div>
   </section>
 
